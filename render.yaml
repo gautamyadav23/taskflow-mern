@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: taskflow-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://bfhladmin:%40bfhl1@bfhl-api-cluster.h4eoedr.mongodb.net/bfhl?retryWrites=true&w=majority
+      - key: PORT
+        value: 5000
